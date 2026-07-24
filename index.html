@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدرسة المنار الإسلامية لغات | El Manar Islamic Language School</title>
+  <meta name="description" content="الموقع والتطبيق الرسمي لمدرسة المنار الإسلامية للغات بالمهندسين - الجيزة. ثيمات متعددة ودعم للغات العربية والإنجليزية والفرنسية.">
+  <meta name="author" content="الطالب محمد مدحت محمود">
+
+  <!-- Mobile APK & PWA Meta Tags -->
+  <meta name="theme-color" content="#0b1d3a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="مدرسة المنار">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Bar with Language & Theme Controls -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-info">
+        <span><i class="fas fa-map-marker-alt text-gold"></i> <span data-i18n="topAddress">2 ش عمر بن عبد العزيز، بجوار مسجد أنس بن مالك، المهندسين - الجيزة</span></span>
+        <span><i class="fas fa-phone-alt text-gold"></i> <span data-i18n="topPhones">0237493663 / 0237618318 / 0237490954</span></span>
+      </div>
+
+      <!-- Controls: Multi-Language & Multi-Theme -->
+      <div class="top-controls">
+        <!-- Language Switcher -->
+        <label style="font-size: 0.8rem; color: #cbd5e1;"><i class="fas fa-globe text-gold"></i> اللغة:</label>
+        <select class="select-styled" id="langSelect">
+          <option value="ar">العربية 🇪🇬</option>
+          <option value="en">English 🇬🇧</option>
+          <option value="fr">Français 🇫🇷</option>
+        </select>
+
+        <!-- Theme Switcher -->
+        <label style="font-size: 0.8rem; color: #cbd5e1; margin-left: 10px;"><i class="fas fa-palette text-gold"></i> الثيم:</label>
+        <select class="select-styled" id="themeSelect">
+          <option value="navy">الكحلي والذهبي (الملكي)</option>
+          <option value="emerald">الزمردي الأكاديمي (الأخضر)</option>
+          <option value="sapphire">السفير الملكي (الأزرق)</option>
+          <option value="dark">الوضع الليلي (Dark)</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar Header -->
+  <nav class="navbar">
+    <div class="container navbar-container">
+      <a href="#" class="brand-logo">
+        <div class="logo-crest">
+          <svg width="34" height="34" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 5 L85 25 L85 75 L50 95 L15 75 L15 25 Z" stroke="#d4af37" stroke-width="4" fill="#0b1d3a"/>
+            <path d="M30 50 C40 45 48 52 50 55 C52 52 60 45 70 50 L70 70 C60 65 52 72 50 70 C48 72 40 65 30 70 Z" fill="#d4af37"/>
+            <circle cx="50" cy="25" r="5" fill="#ffffff"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 data-i18n="schoolName">مدرسة المنار الإسلامية لغات</h1>
+          <p data-i18n="schoolMotto">EL- MANAR ISLAMIC LANGUAGE SCHOOL | GIZA • "علم... قيم... إبداع"</p>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#hero" class="active" data-i18n="navHome">الرئيسية</a></li>
+        <li><a href="#about" data-i18n="navAbout">عن المدرسة والمؤسس</a></li>
+        <li><a href="#schedules" data-i18n="navExams">جداول الاختبارات</a></li>
+        <li><a href="#holidays" data-i18n="navHolidays">أيام الإجازات</a></li>
+        <li><a href="#facebook-hub" data-i18n="navFacebook">صفحة الفيسبوك</a></li>
+        <li><a href="#contact" data-i18n="navContact">التواصل والموقع</a></li>
+      </ul>
+
+      <div>
+        <a href="https://wa.me/20237493663" class="btn btn-gold" target="_blank">
+          <i class="fab fa-whatsapp"></i> واتساب الإدارة
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero & Promo Announcement Section -->
+  <section class="hero" id="hero">
+    <div class="container">
+      
+      <!-- Interactive School Promo Announcement Banner -->
+      <div class="promo-banner-badge">
+        <div>
+          <h3 data-i18n="promoBannerTitle">🌟 الإعلان الرسمي: ميزات مدرسة المنار الإسلامية لغات 2026</h3>
+          <p data-i18n="promoBannerText" style="margin-top: 4px; font-size: 0.95rem;">انضموا إلينا لتجربة تعليمية رائدة تجمع بين اللغات المرتفعة Macmillan/O-Level وتحفيظ القرآن ومعامل الابتكارات STEAM.</p>
+        </div>
+        <a href="https://www.facebook.com/share/1DDVXP9CA1/" target="_blank" class="btn btn-navy" style="white-space: nowrap;">
+          <i class="fab fa-facebook"></i> <span data-i18n="fbButton">زيارة صفحة الفيسبوك الرسمية</span>
+        </a>
+      </div>
+
+      <div style="max-width: 800px; margin-bottom: 30px;">
+        <h2 data-i18n="heroTitle" style="font-size: 2.8rem; font-weight: 900; line-height: 1.2;">صرح تعليمي ترتكز فيه القيم الإسلامية واللغات الأجنبية</h2>
+        <p data-i18n="heroDesc" style="font-size: 1.15rem; color: #cbd5e1; margin-top: 15px;">مدرسة المنار الإسلامية للغات بالمهندسين تُقدّم بيئة تربوية نيرة تدمج بين التميز الأكاديمي المرموق في اللغات الأجنبية، وتحفيظ القرآن الكريم والأخلاق الفاضلة.</p>
+      </div>
+
+      <!-- Feature Cards Grid (Interactive Announcement Features) -->
+      <div class="features-grid-promo">
+        <div class="promo-card">
+          <div class="promo-icon"><i class="fas fa-language"></i></div>
+          <h4 data-i18n="feature1Title">مناهج لغات متطورة</h4>
+          <p data-i18n="feature1Desc">تدريس إنجليزي مستوى مرتفع Macmillan وO-Level ولغة فرنسية وألمانية برعاية نخبة المعلمين.</p>
+        </div>
+
+        <div class="promo-card">
+          <div class="promo-icon"><i class="fas fa-quran"></i></div>
+          <h4 data-i18n="feature2Title">برنامج القرآن والأخلاق</h4>
+          <p data-i18n="feature2Desc">تحفيظ القرآن الكريم كاملاً وتجويده مع التوعية السلوكية والأخلاقية الرفيعة.</p>
+        </div>
+
+        <div class="promo-card">
+          <div class="promo-icon"><i class="fas fa-atom"></i></div>
+          <h4 data-i18n="feature3Title">معامل STEAM والتكنولوجيا</h4>
+          <p data-i18n="feature3Desc">معامل روبوتات وعلوم ولغات حاسوبية حديثة لتنمية مهارات التفكير والابتكار.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Real Exam Timetables Section -->
+  <section class="schedules-section" id="schedules">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 30px;">
+        <h2 data-i18n="navExams" style="font-size: 2rem; font-weight: 900;">جداول الاختبارات المعتمدة</h2>
+        <p style="color: var(--text-muted);">عرض كامل لجدول امتحانات كافة المراحل الدراسية</p>
+      </div>
+
+      <div class="schedule-tabs">
+        <button class="tab-btn" data-stage="kg">رياض الأطفال (KG)</button>
+        <button class="tab-btn" data-stage="primary">المرحلة الابتدائية</button>
+        <button class="tab-btn active" data-stage="prep">المرحلة الإعدادية</button>
+        <button class="tab-btn" data-stage="secondary">المرحلة الثانوية</button>
+      </div>
+
+      <div style="background: var(--card-bg); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-md);">
+        <table class="custom-table">
+          <thead>
+            <tr>
+              <th>اليوم والتاريخ</th>
+              <th>التوقيت</th>
+              <th>المرحلة</th>
+              <th>المادة الدراسية</th>
+              <th>مقر اللجنة</th>
+            </tr>
+          </thead>
+          <tbody id="examScheduleBody">
+            <!-- Populated via script.js -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Developer Signature -->
+  <footer>
+    <div class="container" style="text-align: center;">
+      <h3 data-i18n="schoolName">مدرسة المنار الإسلامية لغات</h3>
+      <p style="margin: 10px 0 20px;" data-i18n="topAddress">2 ش عمر بن عبد العزيز، بجوار مسجد أنس بن مالك، المهندسين - الجيزة</p>
+      <div style="display: flex; justify-content: center; gap: 15px; margin-bottom: 25px;">
+        <a href="https://www.facebook.com/share/1DDVXP9CA1/" target="_blank" class="btn btn-gold"><i class="fab fa-facebook"></i> الفيسبوك الرسمي</a>
+        <a href="https://wa.me/20237493663" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> الواتساب</a>
+      </div>
+
+      <!-- Developer Signature -->
+      <div>
+        <div class="creator-signature-card">
+          <i class="fas fa-crown text-gold"></i>
+          <div class="creator-text">
+            <span data-i18n="footerCreator">صنع بواسطة الطالب: محمد مدحت محمود</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
